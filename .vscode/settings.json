@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "stf/src",
+        "src"
+    ],
+    "java.project.outputPath": "stf/bin",
+    "java.project.referencedLibraries": [
+        "stf/lib/**/*.jar",
+        "lib/**/*.jar"
+    ]
+}

@@ -1,0 +1,17 @@
+# Compiled Java bytecode
+*.class
+/stf/bin/
+/models/
+
+# Backup files and archives
+*.bak
+SmartTeamFormation.zip/
+
+# Saved local credentials
+.saved_login.properties
+*.env
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+*.log
